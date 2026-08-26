@@ -1,0 +1,4 @@
+Brand,info1,info2,MSC#,MFR#,StockStatus,Price,DetailURL,PageURL,ScrapedAt
+Example Industrial,Motion Control,Example Compact Damper,00000001,EX-DAMP-100,Example availability,$24.50,https://msc-example.invalid/product/details/00000001,https://msc-example.invalid/browse/tn?navid=EXAMPLE&page=1&viewType=list,2026-01-15 10:30:00
+Sample Works,Gas Springs,Sample Adjustable Gas Spring,00000002,SW-GAS-200,Example availability,$31.75,https://msc-example.invalid/product/details/00000002,https://msc-example.invalid/browse/tn?navid=EXAMPLE&page=1&viewType=list,2026-01-15 10:30:04
+

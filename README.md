@@ -230,9 +230,6 @@ git clone https://github.com/Kuvelet/Python_MSC_Catalog_Scraper.git
 cd Python_MSC_Catalog_Scraper
 ```
 
-Until the repository is published, the downloadable project folder can be used in
-the same way.
-
 ### 2. Create a virtual environment
 
 macOS or Linux:

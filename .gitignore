@@ -1,0 +1,25 @@
+# Python caches and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local environments and editor settings
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+
+# Runtime scraper output
+data/*.csv
+playwright-report/
+test-results/
+
+# Local notebooks
+.ipynb_checkpoints/
+

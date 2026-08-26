@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-msc-catalog-scraper"
+version = "1.0.0"
+description = "An async Playwright pipeline for durable, resumable MSC Direct catalog extraction."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+    "playwright>=1.40,<2.0",
+]
+
+[project.scripts]
+msc-direct-scraper = "msc_direct_scraper.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
