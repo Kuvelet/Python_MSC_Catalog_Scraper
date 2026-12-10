@@ -25,10 +25,6 @@ Each accepted row is appended, flushed, and submitted for filesystem synchroniza
 
 I defined the target category and output fields, supplied listing markup, and tested successive implementations. I refined page navigation and per-record saving with AI coding assistance.
 
-## Verification
-
-Recorded validation passed 12 offline tests covering configuration, URL construction, parsing helpers, and CSV persistence, with additional source and notebook checks. These checks do not establish current website compatibility. Preserved price-parsing and availability issues are described in the behavior notes.
-
 ## References
 
 - [Source modules](src/msc_direct_scraper/) and [notebook](MSCScraper.ipynb)
