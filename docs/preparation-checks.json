@@ -1,0 +1,20 @@
+{
+  "preparedDate": "2026-12-10",
+  "baselineCommit": "a4498501e2c5c339a853c113807eb7d883fb1ca0",
+  "remoteFilesRetrievedAndBlobVerified": 17,
+  "canonicalFilesPreservedByteForByte": 13,
+  "unchangedSourceModules": 6,
+  "unchangedExistingTestFiles": 3,
+  "existingUnitTestsPassed": 12,
+  "staticChecksPassed": 25,
+  "powerShellParseErrors": {"setup.ps1": 0, "run.ps1": 0},
+  "notebookSchemaValidated": true,
+  "notebookCodeExecuted": false,
+  "readmeInstallationCommands": 0,
+  "missingMarkdownFileLinks": [],
+  "personalPathOrKnownPrivateCompanyIdentifierFindings": [],
+  "dependenciesInstalled": false,
+  "liveWebsiteRequests": 0,
+  "remoteWrites": 0,
+  "note": "GitHub read-only retrieval was used to locate the existing canonical public package. Notebook schema validation used already installed tooling. Source/runtime behavior was not changed."
+}

@@ -1,0 +1,64 @@
+{
+  "projectName": "MSC Product Listing Scraper",
+  "repository": "Kuvelet/Python_MSC_Catalog_Scraper",
+  "baselineCommit": "a4498501e2c5c339a853c113807eb7d883fb1ca0",
+  "packageVersion": "1.0.0",
+  "preparedDate": "2026-12-10",
+  "canonicalSourceDirectory": "src/msc_direct_scraper",
+  "entrypoints": {
+    "module": "msc_direct_scraper",
+    "consoleScript": "msc-direct-scraper",
+    "notebook": "MSCScraper.ipynb",
+    "setup": "setup.ps1",
+    "run": "run.ps1",
+    "openNotebook": "open-jupyter.cmd"
+  },
+  "recreationGuide": "docs/RECREATE.md",
+  "dependencies": {
+    "python": ">=3.10",
+    "runtime": [
+      "playwright>=1.40,<2.0"
+    ],
+    "notebook": [
+      "jupyterlab",
+      "ipykernel"
+    ],
+    "exactHistoricalEnvironmentKnown": false
+  },
+  "input": "ScraperConfig or CLI flags; no input CSV and no automatic JSON loading",
+  "output": "data/msc_scrape_incremental.csv by default",
+  "schema": [
+    "Brand",
+    "info1",
+    "info2",
+    "MSC#",
+    "MFR#",
+    "StockStatus",
+    "Price",
+    "DetailURL",
+    "PageURL",
+    "ScrapedAt"
+  ],
+  "persistence": "Append, flush, fsync per unseen MSC identifier; reruns revisit configured pages and skip existing identifiers without price refresh",
+  "knownLimits": [
+    "Thousands-separated price parsing defect",
+    "Narrow stock selector",
+    "No retries or saved next-page cursor",
+    "No full CSV schema validation, lock or partial-row repair",
+    "Current website/browser compatibility not revalidated"
+  ],
+  "verification": {
+    "suite": "12 existing standard-library unit tests",
+    "report": "docs/validation.json",
+    "newDependencyInstallation": false,
+    "newLiveScraping": false
+  },
+  "readingOrder": [
+    "README.md",
+    "AGENTS.md",
+    "docs/RECREATE.md",
+    "docs/BEHAVIOR.md",
+    "docs/PROVENANCE.md",
+    "docs/validation.json"
+  ]
+}

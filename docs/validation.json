@@ -1,0 +1,186 @@
+{
+  "preparedDate": "2026-12-10",
+  "python": "3.14.5",
+  "platform": "win32",
+  "baselineCommit": "a4498501e2c5c339a853c113807eb7d883fb1ca0",
+  "staticChecks": [
+    {
+      "name": "All six canonical source modules compile",
+      "passed": true
+    },
+    {
+      "name": "Public package imports without loading Playwright",
+      "passed": true
+    },
+    {
+      "name": "Public package exports configuration and async entrypoint",
+      "passed": true
+    },
+    {
+      "name": "CLI parser accepts documented options without launching",
+      "passed": true
+    },
+    {
+      "name": "Known thousands-price limitation remains explicit",
+      "passed": true
+    },
+    {
+      "name": "Reference configuration matches package defaults",
+      "passed": true
+    },
+    {
+      "name": "Notebook has unexecuted configuration and run cells",
+      "passed": true
+    },
+    {
+      "name": "Notebook cells compile with top-level await",
+      "passed": true
+    },
+    {
+      "name": "Notebook imports canonical package and awaits its API",
+      "passed": true
+    },
+    {
+      "name": "Fictional sample matches output schema",
+      "passed": true
+    },
+    {
+      "name": "Fictional sample uses reserved example domains",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: LICENSE",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: data/README.md",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: examples/sample_output.csv",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: pyproject.toml",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: src/msc_direct_scraper/__init__.py",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: src/msc_direct_scraper/__main__.py",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: src/msc_direct_scraper/config.py",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: src/msc_direct_scraper/csv_store.py",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: src/msc_direct_scraper/parsing.py",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: src/msc_direct_scraper/scraper.py",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: tests/test_config.py",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: tests/test_csv_store.py",
+      "passed": true
+    },
+    {
+      "name": "Baseline bytes preserved: tests/test_parsing.py",
+      "passed": true
+    },
+    {
+      "name": "Existing suite contains exactly 12 tests",
+      "passed": true
+    }
+  ],
+  "unitTests": {
+    "run": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "preservedBaselineFiles": [
+    {
+      "path": "LICENSE",
+      "sha256": "1d3e5a4b437cd623fcef7922adea2783feeb33dda0bc868a7a94f714ad025435",
+      "blobSha": "a5be208344ef8daef3483701d6b8c7a2cff7bfa4"
+    },
+    {
+      "path": "data/README.md",
+      "sha256": "b82f367329b6747cda3ce377c34ef9d106a0ae198e73b77ec0d8ca9f7380015d",
+      "blobSha": "bd4ffbeebe557bfa81e76d498f24af084fd80f4f"
+    },
+    {
+      "path": "examples/sample_output.csv",
+      "sha256": "7d52a8f69ba1f5fcfcd4ea71fcd644acc3d1d805edfefe82c13b45bcbb8cb066",
+      "blobSha": "0bc7372f6c6274209a3951ad022919ab89fb1984"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "53d38a859a81cb3b120e8e2bb67c252937d913988983998890495ea6a34d7685",
+      "blobSha": "72e4deeccd06b40d7e9fc630e9e672458b8f480d"
+    },
+    {
+      "path": "src/msc_direct_scraper/__init__.py",
+      "sha256": "ff58d42d172d18c70c926c8787a0ce52e3624c858569de8eedcb7c1a725860ca",
+      "blobSha": "6b6ea55a49a51fdf3f3992807a03d426cd3c3782"
+    },
+    {
+      "path": "src/msc_direct_scraper/__main__.py",
+      "sha256": "a03a6284e6ea976ca3a52fc4e250390b60c056bb516a5946581f4e04a420cc99",
+      "blobSha": "82ecfe7ea98c1464732c1d5a039209dd629555f0"
+    },
+    {
+      "path": "src/msc_direct_scraper/config.py",
+      "sha256": "5da6d26cebe2ce292de205920a19fe940a3cff81475dd9db8e502daa681ba624",
+      "blobSha": "b3ec8a67a3100642b13a06925670243150a473ef"
+    },
+    {
+      "path": "src/msc_direct_scraper/csv_store.py",
+      "sha256": "ac96f9a51af0af6c66322fdd0e9f4618007572d8984e4e886e4592725dd57ae5",
+      "blobSha": "428692711f19c05d2a33cac7fd2a84e61f92313d"
+    },
+    {
+      "path": "src/msc_direct_scraper/parsing.py",
+      "sha256": "cce2c51948c1497daecd7dd462d166292251f4f56d7e61df1e42c5f29acc71c4",
+      "blobSha": "10ad0474a8015fdb5b48882446936ef3cbf05f5e"
+    },
+    {
+      "path": "src/msc_direct_scraper/scraper.py",
+      "sha256": "400313ca98118b65107fbc9a4a6d8c3d0bd0ad657c251b65cf5a2871172eae0d",
+      "blobSha": "8c536271ec491cfaf946ffcfe41c8f15e29a05da"
+    },
+    {
+      "path": "tests/test_config.py",
+      "sha256": "a23aa8238adf76e0602bd71b884f3e828b5ff4879df7fc22599995a1690f3d08",
+      "blobSha": "f31353187796136ade213b02097b1b3dd9490087"
+    },
+    {
+      "path": "tests/test_csv_store.py",
+      "sha256": "781c692d100a209da9fed505e06753951011ca69940ef54e268a3e22439445c1",
+      "blobSha": "0ec12db2401da6c69c4fea51c7f4d8f631f14bce"
+    },
+    {
+      "path": "tests/test_parsing.py",
+      "sha256": "e715492602f11e9b4c24a0e55027519e47f2f07b73893d63f7500dbb9ca86ea8",
+      "blobSha": "95a7f1e2d206aec1ee2458212d0b802b47fd2fcf"
+    }
+  ],
+  "passed": true,
+  "browserLaunched": false,
+  "dependencyInstallationPerformed": false,
+  "networkRequests": 0,
+  "scope": "Standard-library tests, source/package/notebook structure, and synthetic CSV data; no current-site or installed browser environment validation."
+}

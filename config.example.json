@@ -1,0 +1,13 @@
+{
+  "notice": "Reference only; the package does not load this JSON. Use CLI options or ScraperConfig in the notebook.",
+  "start_url": "https://www.mscdirect.com/browse/tn?navid=2103997&page=1&viewType=list&action=ur",
+  "page_start": 1,
+  "page_end": 121,
+  "output_path": "data/msc_scrape_incremental.csv",
+  "headless": false,
+  "slow_mo_ms": 50,
+  "navigation_timeout_ms": 60000,
+  "selector_timeout_ms": 30000,
+  "viewport_width": 1440,
+  "viewport_height": 900
+}

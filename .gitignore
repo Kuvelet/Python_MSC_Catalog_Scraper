@@ -23,3 +23,14 @@ test-results/
 # Local notebooks
 .ipynb_checkpoints/
 
+# Local configuration and incidental runtime state
+.env
+.env.*
+!.env.example
+config.json
+*.log
+storage_state*.json
+cookies*.json
+*.zip
+Thumbs.db
+

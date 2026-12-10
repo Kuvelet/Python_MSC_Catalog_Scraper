@@ -1,0 +1,99 @@
+{
+  "repository": "Kuvelet/Python_MSC_Catalog_Scraper",
+  "baselineCommit": "a4498501e2c5c339a853c113807eb7d883fb1ca0",
+  "baselineTree": "9e6211ae972efa9a7373c33fee30acbe9217bf40",
+  "retrievedDate": "2026-12-10",
+  "files": [
+    {
+      "path": ".gitignore",
+      "blobSha": "043dd924e0a7537432d3245b3b94792c984db14a",
+      "requiredUnchanged": false
+    },
+    {
+      "path": "LICENSE",
+      "blobSha": "a5be208344ef8daef3483701d6b8c7a2cff7bfa4",
+      "requiredUnchanged": true
+    },
+    {
+      "path": "README.md",
+      "blobSha": "8cb81f2d2389612b5c8345d56b1696224da50031",
+      "requiredUnchanged": false
+    },
+    {
+      "path": "REVIEW.md",
+      "blobSha": "0871123321bd7b76016a42a70cea784aecf3c005",
+      "requiredUnchanged": false
+    },
+    {
+      "path": "data/README.md",
+      "blobSha": "bd4ffbeebe557bfa81e76d498f24af084fd80f4f",
+      "requiredUnchanged": true
+    },
+    {
+      "path": "examples/sample_output.csv",
+      "blobSha": "0bc7372f6c6274209a3951ad022919ab89fb1984",
+      "requiredUnchanged": true
+    },
+    {
+      "path": "portfolio_resume.md",
+      "blobSha": "b49feb3ce2e06834a1d1f56ba0f09bbcf83e1eec",
+      "requiredUnchanged": false
+    },
+    {
+      "path": "pyproject.toml",
+      "blobSha": "72e4deeccd06b40d7e9fc630e9e672458b8f480d",
+      "requiredUnchanged": true
+    },
+    {
+      "path": "src/msc_direct_scraper/__init__.py",
+      "blobSha": "6b6ea55a49a51fdf3f3992807a03d426cd3c3782",
+      "requiredUnchanged": true
+    },
+    {
+      "path": "src/msc_direct_scraper/__main__.py",
+      "blobSha": "82ecfe7ea98c1464732c1d5a039209dd629555f0",
+      "requiredUnchanged": true
+    },
+    {
+      "path": "src/msc_direct_scraper/config.py",
+      "blobSha": "b3ec8a67a3100642b13a06925670243150a473ef",
+      "requiredUnchanged": true
+    },
+    {
+      "path": "src/msc_direct_scraper/csv_store.py",
+      "blobSha": "428692711f19c05d2a33cac7fd2a84e61f92313d",
+      "requiredUnchanged": true
+    },
+    {
+      "path": "src/msc_direct_scraper/parsing.py",
+      "blobSha": "10ad0474a8015fdb5b48882446936ef3cbf05f5e",
+      "requiredUnchanged": true
+    },
+    {
+      "path": "src/msc_direct_scraper/scraper.py",
+      "blobSha": "8c536271ec491cfaf946ffcfe41c8f15e29a05da",
+      "requiredUnchanged": true
+    },
+    {
+      "path": "tests/test_config.py",
+      "blobSha": "f31353187796136ade213b02097b1b3dd9490087",
+      "requiredUnchanged": true
+    },
+    {
+      "path": "tests/test_csv_store.py",
+      "blobSha": "0ec12db2401da6c69c4fea51c7f4d8f631f14bce",
+      "requiredUnchanged": true
+    },
+    {
+      "path": "tests/test_parsing.py",
+      "blobSha": "95a7f1e2d206aec1ee2458212d0b802b47fd2fcf",
+      "requiredUnchanged": true
+    }
+  ],
+  "adaptations": [
+    "Portfolio README and supporting public copy revised; originals preserved in local review records.",
+    "Added package-importing notebook, recreation/agent/context documentation, source provenance and validation helper.",
+    "Added package-delegating requirements, configuration reference and portable Windows launchers.",
+    "Extended Git ignore rules; no changes to canonical package source, existing tests, package metadata, license or sample."
+  ]
+}
